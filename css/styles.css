@@ -1,19 +1,56 @@
-body{
-    font-family: garamond,Georgia,serif;
-    padding: 30px;
-}
-.opcion{
-    border: 3px solid #f2d5a2;
-    background-color: #fdf2df;
-    border-radius: 12px;
-    padding: 16px;
-    margin: 20px;
+body {
+  font-family: Garamond, Georgia, serif;
+  margin: 30px;
+  background: #fff;
 }
 
-#tema_principal{
-    color: rgb(23, 23, 22);
-    border: 3px solid #101010;
-    
-    height: 20px;
-    font-size: 20;
+#tema {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+
+#tema_principal {
+  width: 100%;
+  border: 3px solid black;
+  padding: 5px;
+  font-size: 20px;
+}
+
+
+.principal {
+  padding: 16px;
+  border: 3px solid #f2d5a2;
+  border-radius: 12px;
+  background: #fdf2df;
+  box-sizing: border-box;
+}
+
+.principal img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 0%;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .principal {
+    width: 100%;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 980px) {
+  .principal {
+    width: 48%;
+  }
+}
+
+@media (min-width: 981px) {
+  .principal {
+    width: 30%;
+  }
 }
